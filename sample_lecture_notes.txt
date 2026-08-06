@@ -1,0 +1,7 @@
+Cybersecurity & Modern Encryption Fundamentals
+
+Cybersecurity is the practice of protecting systems, networks, and programs from digital attacks. These cyberattacks are usually aimed at accessing, changing, or destroying sensitive information; extorting money from users via ransomware; or interrupting normal business processes. 
+
+A cornerstone of modern information security is Cryptography. Symmetric Encryption utilizes a single secret key for both encryption and decryption (such as AES-256), whereas Asymmetric Encryption uses a public-private key pair (such as RSA or Elliptic Curve Cryptography). In asymmetric cryptography, the public key encrypts data while only the matching private key can decrypt it.
+
+Key security principles include the CIA Triad: Confidentiality (preventing unauthorized disclosure), Integrity (ensuring data is not altered in transit via cryptographic hash functions like SHA-256), and Availability (ensuring systems remain operational against Distributed Denial of Service or DDoS attacks). Multi-Factor Authentication (MFA) and Zero Trust Architecture further enforce that no user or device is trusted by default, even if connected to a permissioned corporate network.
