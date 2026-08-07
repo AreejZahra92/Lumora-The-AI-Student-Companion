@@ -266,11 +266,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
 
         {/* Workspace Panel Overlay OR Hero Content */}
         {workspaceOpen ? (
-          <div className="flex-1 flex flex-col items-center justify-start pt-4 sm:pt-6 pb-12 relative z-30 overflow-y-auto max-h-[calc(100vh-100px)] mt-4 scrollbar-none">
+          <div className="flex-1 flex flex-col items-center justify-start pt-2 sm:pt-6 pb-12 relative z-30 overflow-y-auto max-h-[calc(100dvh-80px)] mt-2 sm:mt-4 scrollbar-none px-2">
             <div className="w-full max-w-4xl relative">
               <button
                 onClick={() => onToggleWorkspace(false)}
-                className="absolute top-6 right-6 text-white/80 hover:text-white p-2.5 rounded-full liquid-glass border border-white/20 transition-all shadow-md z-40 cursor-pointer hover:bg-white/20"
+                className="absolute top-4 right-4 sm:top-6 sm:right-6 text-white/80 hover:text-white p-2.5 rounded-full liquid-glass border border-white/20 transition-all shadow-md z-40 cursor-pointer hover:bg-white/20"
                 aria-label="Close workspace"
                 title="Close"
               >

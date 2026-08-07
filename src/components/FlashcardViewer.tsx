@@ -94,61 +94,61 @@ export const FlashcardViewer: React.FC<FlashcardViewerProps> = ({ flashcards, on
 
       {/* 3D Flip Card Container */}
       <div
-        className="w-full min-h-[380px] perspective-1000 cursor-pointer focus:outline-none"
+        className="w-full min-h-[320px] sm:min-h-[380px] perspective-1000 cursor-pointer focus:outline-none"
         onClick={() => setIsFlipped(!isFlipped)}
         tabIndex={0}
         role="button"
         aria-label={`Flashcard: ${isFlipped ? 'Showing Answer' : 'Showing Question'}. Press Space to flip.`}
       >
         <div
-          className={`relative w-full min-h-[380px] transform-style-3d transition-transform duration-500 ease-in-out ${
+          className={`relative w-full min-h-[320px] sm:min-h-[380px] transform-style-3d transition-transform duration-500 ease-in-out ${
             isFlipped ? 'rotate-y-180' : ''
           }`}
         >
           {/* Card Front (Question) */}
-          <div className="absolute inset-0 w-full h-full backface-hidden liquid-glass rounded-3xl p-8 sm:p-12 flex flex-col justify-between shadow-[0_0_60px_rgba(0,0,0,0.8)] border border-white/25">
+          <div className="absolute inset-0 w-full h-full backface-hidden liquid-glass rounded-3xl p-6 sm:p-12 flex flex-col justify-between shadow-[0_0_60px_rgba(0,0,0,0.8)] border border-white/25">
             <div className="flex items-center justify-between text-xs text-white">
-              <span className="liquid-glass px-4 py-1.5 rounded-full text-indigo-200 border border-white/25 font-bold">
+              <span className="liquid-glass px-3 sm:px-4 py-1 rounded-full text-indigo-200 border border-white/25 font-bold text-[10px] sm:text-xs">
                 {currentCard.chapter}
               </span>
-              <span className="flex items-center gap-1.5 text-white font-medium">
-                <HelpCircle className="w-4 h-4 text-amber-300" /> Tap or press Space to Flip
+              <span className="flex items-center gap-1.5 text-white font-medium text-[10px] sm:text-xs">
+                <HelpCircle className="w-3.5 h-3.5 text-amber-300" /> Tap to Flip
               </span>
             </div>
 
-            <div className="my-auto text-center py-6">
-              <h3 className="text-2xl sm:text-4xl font-serif font-bold text-white leading-relaxed">
+            <div className="my-auto text-center py-4">
+              <h3 className="text-xl sm:text-4xl font-serif font-bold text-white leading-relaxed">
                 {currentCard.question}
               </h3>
             </div>
 
-            <div className="flex items-center justify-between pt-4 border-t border-white/20 text-xs font-semibold text-white">
+            <div className="flex items-center justify-between pt-3 border-t border-white/20 text-[10px] sm:text-xs font-semibold text-white">
               <span>Active Recall Question</span>
               <span className="flex items-center gap-1.5 text-amber-300 font-bold">
-                <RotateCw className="w-4 h-4" /> Flip for Answer
+                <RotateCw className="w-3.5 h-3.5" /> Tap to Flip Answer
               </span>
             </div>
           </div>
 
           {/* Card Back (Answer) */}
-          <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 liquid-glass rounded-3xl p-8 sm:p-12 flex flex-col justify-between shadow-[0_0_60px_rgba(0,0,0,0.8)] border border-indigo-400/50">
+          <div className="absolute inset-0 w-full h-full backface-hidden rotate-y-180 liquid-glass rounded-3xl p-6 sm:p-12 flex flex-col justify-between shadow-[0_0_60px_rgba(0,0,0,0.8)] border border-indigo-400/50">
             <div className="flex items-center justify-between text-xs text-indigo-200">
-              <span className="liquid-glass px-4 py-1.5 rounded-full text-amber-300 border border-white/25 font-bold">
+              <span className="liquid-glass px-3 sm:px-4 py-1 rounded-full text-amber-300 border border-white/25 font-bold text-[10px] sm:text-xs">
                 Answer & Explanation
               </span>
-              <span className="text-white font-medium">Tap or press Space to Flip back</span>
+              <span className="text-white font-medium text-[10px] sm:text-xs">Tap to Flip back</span>
             </div>
 
-            <div className="my-auto py-6">
-              <p className="text-xl sm:text-2xl text-white font-medium leading-relaxed font-sans-ui">
+            <div className="my-auto py-4">
+              <p className="text-base sm:text-2xl text-white font-medium leading-relaxed font-sans-ui">
                 {currentCard.answer}
               </p>
             </div>
 
-            <div className="flex items-center justify-between pt-4 border-t border-white/20 text-xs font-semibold text-white">
+            <div className="flex items-center justify-between pt-3 border-t border-white/20 text-[10px] sm:text-xs font-semibold text-white">
               <span>Explanation Card</span>
               <span className="text-emerald-400 font-bold flex items-center gap-1">
-                <Sparkles className="w-4 h-4" /> Active Memory Strengthened
+                <Sparkles className="w-3.5 h-3.5" /> Memory Strengthened
               </span>
             </div>
           </div>

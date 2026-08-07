@@ -1,0 +1,13 @@
+Organic Chemistry — Reaction Mechanisms & Nucleophilic Substitution
+
+Organic chemistry is the study of the structure, properties, composition, reactions, and preparation of carbon-containing compounds. Most organic reactions involve electron-rich species (Nucleophiles) reacting with electron-deficient species (Electrophiles).
+
+Nucleophilic Substitution reactions are categorized into two primary mechanisms: SN1 and SN2. 
+
+1. SN2 Mechanism (Substitution Nucleophilic Bimolecular):
+The SN2 reaction is a concerted one-step process where the nucleophile attacks the electrophilic carbon from the backside (180 degrees away from the leaving group) simultaneously as the leaving group departs. This mechanism exhibits second-order reaction kinetics, rate = k[Substrate][Nucleophile], and leads to complete inversion of stereochemical configuration (Walden Inversion). Primary alkyl halides undergo SN2 reactions fastest due to minimal steric hindrance.
+
+2. SN1 Mechanism (Substitution Nucleophilic Unimolecular):
+The SN1 reaction is a stepwise two-step process. In the first rate-determining step, the leaving group departs to form a planar Carbocation Intermediate. In the second step, the nucleophile attacks the carbocation from either face. This mechanism exhibits first-order reaction kinetics, rate = k[Substrate], and leads to Racemization (a mixture of enantiomers). Tertiary alkyl halides undergo SN1 reactions fastest due to carbocation stabilization via hyperconjugation and inductive effects.
+
+Key factors influencing mechanism choice include Substrate Structure (Primary vs. Tertiary), Nucleophile Strength (Strong favors SN2, Weak favors SN1), Leaving Group Ability (Iodide > Bromide > Chloride > Fluoride), and Solvent Type (Polar Aprotic solvents like acetone favor SN2, whereas Polar Protic solvents like water or ethanol favor SN1).
